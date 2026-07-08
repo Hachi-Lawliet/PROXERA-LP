@@ -1,4 +1,5 @@
 import { Card } from '@/components/ui/card'
+import suheiFoto from '@/assets/shuhei-honda.webp'
 
 export function About() {
   return (
@@ -146,7 +147,11 @@ export function About() {
         <div className="space-y-12">
           <Card className="p-8">
             <div className="flex gap-8">
-              <div className="flex-shrink-0 w-32 h-32 bg-navy/10 rounded-lg" />
+              <img
+                src={suheiFoto}
+                alt="本田修平 代表取締役"
+                className="flex-shrink-0 w-32 h-40 object-cover rounded-lg"
+              />
               <div className="flex-1">
                 <h3 className="text-2xl font-serif font-bold text-navy mb-2">
                   本田修平
