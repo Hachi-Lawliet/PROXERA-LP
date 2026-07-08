@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&family=Shippori+Mincho:wght@400;600;700&family=Fraunces:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Navy palette */
+  --navy: 211 92% 10%;
+  --paper: 35 60% 96%;
+  --gray: 210 9% 63%;
+  --accent-blue: 209 24% 53%;
+  --accent-ember: 18 54% 43%;
+
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --navy: 211 92% 92%;
+    --paper: 35 20% 8%;
+    --gray: 210 9% 40%;
+    --accent-blue: 209 24% 60%;
+    --accent-ember: 18 54% 58%;
+  }
+}
+
+:root[data-theme="dark"] {
+  --navy: 211 92% 92%;
+  --paper: 35 20% 8%;
+  --gray: 210 9% 40%;
+  --accent-blue: 209 24% 60%;
+  --accent-ember: 18 54% 58%;
+}
+
+:root[data-theme="light"] {
+  --navy: 211 92% 10%;
+  --paper: 35 60% 96%;
+  --gray: 210 9% 63%;
+  --accent-blue: 209 24% 53%;
+  --accent-ember: 18 54% 43%;
+}
+
+* {
+  @apply border-accent-blue/20;
+}
+
+body {
+  @apply bg-paper text-navy font-sans;
+}
+
+h1, h2, h3, h4 {
+  @apply font-serif;
+}
+
+.text-display {
+  @apply font-display;
+}
+
+.line-clamp-prose {
+  max-width: 65ch;
+  word-break: break-word;
+  overflow-wrap: break-word;
+}
